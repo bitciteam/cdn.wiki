@@ -1,0 +1,2 @@
+- https://cdn.statically.io/gh/bitciteam/cdn/main/assets/coins/svg/BITCI.svg
+- https://cdn.jsdelivr.net/gh/bitciteam/cdn/assets/coins/svg/BITCI.svg
